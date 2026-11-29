@@ -2,43 +2,43 @@
   "login": "hamed75kazemii",
   "name": "Hamed Kazemi",
   "year": 2026,
-  "generated_at": "2026-11-28T11:44:20+00:00",
+  "generated_at": "2026-11-29T11:56:00+00:00",
   "stars": 11,
-  "commits_this_year": 2270,
+  "commits_this_year": 2272,
   "pull_requests": 13,
   "issues": 1,
   "contributed_to": 6,
   "followers": 10,
-  "public_repos": 11,
-  "last_push": "2026-11-27",
+  "public_repos": 12,
+  "last_push": "2026-11-29",
   "languages": [
     {
+      "name": "C",
+      "pct": 44.4
+    },
+    {
       "name": "Dart",
-      "pct": 62.5
+      "pct": 33.8
     },
     {
       "name": "GDScript",
-      "pct": 9.3
+      "pct": 5.0
     },
     {
       "name": "TypeScript",
-      "pct": 8.4
-    },
-    {
-      "name": "JavaScript",
-      "pct": 5.5
-    },
-    {
-      "name": "C++",
       "pct": 4.6
     },
     {
-      "name": "CMake",
-      "pct": 3.6
+      "name": "JavaScript",
+      "pct": 3.0
+    },
+    {
+      "name": "C++",
+      "pct": 2.5
     },
     {
       "name": "Other",
-      "pct": 6.0
+      "pct": 6.8
     }
   ]
 }
