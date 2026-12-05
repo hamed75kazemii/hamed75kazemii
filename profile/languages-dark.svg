@@ -5,33 +5,33 @@
 <clipPath id="bar"><rect x="24" y="54" width="432" height="12" rx="6"/></clipPath>
 <rect x="24" y="54" width="432" height="12" rx="6" fill="#161b22"/>
 <g clip-path="url(#bar)">
-<rect x="24.0" y="54" width="189.6" height="12" fill="#aa9bef"><animate attributeName="width" from="0" to="189.6" dur="0.9s" begin="0.00s" fill="freeze"/></rect>
-<rect x="215.6" y="54" width="143.9" height="12" fill="#8f7fe0"><animate attributeName="width" from="0" to="143.9" dur="0.9s" begin="0.08s" fill="freeze"/></rect>
-<rect x="361.5" y="54" width="19.6" height="12" fill="#7565cf"><animate attributeName="width" from="0" to="19.6" dur="0.9s" begin="0.16s" fill="freeze"/></rect>
-<rect x="383.1" y="54" width="17.9" height="12" fill="#5d4fb8"><animate attributeName="width" from="0" to="17.9" dur="0.9s" begin="0.24s" fill="freeze"/></rect>
-<rect x="402.9" y="54" width="10.9" height="12" fill="#4a3f99"><animate attributeName="width" from="0" to="10.9" dur="0.9s" begin="0.32s" fill="freeze"/></rect>
-<rect x="415.9" y="54" width="8.8" height="12" fill="#3a327a"><animate attributeName="width" from="0" to="8.8" dur="0.9s" begin="0.40s" fill="freeze"/></rect>
-<rect x="426.7" y="54" width="27.3" height="12" fill="#2c2760"><animate attributeName="width" from="0" to="27.3" dur="0.9s" begin="0.48s" fill="freeze"/></rect>
+<rect x="24.0" y="54" width="181.0" height="12" fill="#aa9bef"><animate attributeName="width" from="0" to="181.0" dur="0.9s" begin="0.00s" fill="freeze"/></rect>
+<rect x="207.0" y="54" width="137.4" height="12" fill="#8f7fe0"><animate attributeName="width" from="0" to="137.4" dur="0.9s" begin="0.08s" fill="freeze"/></rect>
+<rect x="346.4" y="54" width="25.6" height="12" fill="#7565cf"><animate attributeName="width" from="0" to="25.6" dur="0.9s" begin="0.16s" fill="freeze"/></rect>
+<rect x="374.0" y="54" width="18.7" height="12" fill="#5d4fb8"><animate attributeName="width" from="0" to="18.7" dur="0.9s" begin="0.24s" fill="freeze"/></rect>
+<rect x="394.7" y="54" width="17.0" height="12" fill="#4a3f99"><animate attributeName="width" from="0" to="17.0" dur="0.9s" begin="0.32s" fill="freeze"/></rect>
+<rect x="413.7" y="54" width="8.4" height="12" fill="#3a327a"><animate attributeName="width" from="0" to="8.4" dur="0.9s" begin="0.40s" fill="freeze"/></rect>
+<rect x="424.1" y="54" width="29.9" height="12" fill="#2c2760"><animate attributeName="width" from="0" to="29.9" dur="0.9s" begin="0.48s" fill="freeze"/></rect>
 </g>
 <rect x="24.0" y="89" width="10" height="10" rx="3" fill="#aa9bef"/>
 <text class="k" x="40.0" y="98">C</text>
-<text class="p" x="160.0" y="98" text-anchor="end">44.4%</text>
+<text class="p" x="160.0" y="98" text-anchor="end">42.4%</text>
 <rect x="168.0" y="89" width="10" height="10" rx="3" fill="#8f7fe0"/>
 <text class="k" x="184.0" y="98">Dart</text>
-<text class="p" x="304.0" y="98" text-anchor="end">33.8%</text>
+<text class="p" x="304.0" y="98" text-anchor="end">32.3%</text>
 <rect x="312.0" y="89" width="10" height="10" rx="3" fill="#7565cf"/>
-<text class="k" x="328.0" y="98">GDScript</text>
-<text class="p" x="448.0" y="98" text-anchor="end">5.0%</text>
+<text class="k" x="328.0" y="98">JavaScript</text>
+<text class="p" x="448.0" y="98" text-anchor="end">6.4%</text>
 <rect x="24.0" y="111" width="10" height="10" rx="3" fill="#5d4fb8"/>
-<text class="k" x="40.0" y="120">TypeScript</text>
-<text class="p" x="160.0" y="120" text-anchor="end">4.6%</text>
+<text class="k" x="40.0" y="120">GDScript</text>
+<text class="p" x="160.0" y="120" text-anchor="end">4.8%</text>
 <rect x="168.0" y="111" width="10" height="10" rx="3" fill="#4a3f99"/>
-<text class="k" x="184.0" y="120">JavaScript</text>
-<text class="p" x="304.0" y="120" text-anchor="end">3.0%</text>
+<text class="k" x="184.0" y="120">TypeScript</text>
+<text class="p" x="304.0" y="120" text-anchor="end">4.4%</text>
 <rect x="312.0" y="111" width="10" height="10" rx="3" fill="#3a327a"/>
-<text class="k" x="328.0" y="120">C++</text>
-<text class="p" x="448.0" y="120" text-anchor="end">2.5%</text>
+<text class="k" x="328.0" y="120">HTML</text>
+<text class="p" x="448.0" y="120" text-anchor="end">2.4%</text>
 <rect x="24.0" y="133" width="10" height="10" rx="3" fill="#2c2760"/>
 <text class="k" x="40.0" y="142">Other</text>
-<text class="p" x="160.0" y="142" text-anchor="end">6.8%</text>
+<text class="p" x="160.0" y="142" text-anchor="end">7.4%</text>
 </svg>
