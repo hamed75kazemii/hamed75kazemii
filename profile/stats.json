@@ -2,13 +2,13 @@
   "login": "hamed75kazemii",
   "name": "Hamed Kazemi",
   "year": 2026,
-  "generated_at": "2026-12-06T11:53:30+00:00",
-  "stars": 11,
-  "commits_this_year": 2313,
+  "generated_at": "2026-12-07T13:24:45+00:00",
+  "stars": 12,
+  "commits_this_year": 2348,
   "pull_requests": 13,
   "issues": 1,
   "contributed_to": 7,
-  "followers": 10,
+  "followers": 11,
   "public_repos": 13,
   "last_push": "2026-12-06",
   "languages": [
@@ -22,7 +22,7 @@
     },
     {
       "name": "JavaScript",
-      "pct": 6.6
+      "pct": 6.7
     },
     {
       "name": "GDScript",
