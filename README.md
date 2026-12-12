@@ -11,7 +11,7 @@
 
 <!-- NAME / TAGLINE - animated typing -->
 <a href="https://github.com/hamed75kazemii">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=26&duration=2600&pause=900&color=AA9BEF&center=true&vCenter=true&width=880&lines=Hamed+Kazemi+-+Mobile+%26+Full-Stack+Engineer;Flutter+/+Swift+/+Kotlin+/+Node.js+/+TypeScript;Building+social+platforms+end+to+end" alt="typing banner">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=26&duration=2600&pause=900&color=AA9BEF&center=true&vCenter=true&width=880&lines=Hamed+Kazemi+-+Full-Stack+Developer+%26+Maker;If+it+runs+on+code,+I+build+it.;Phone+/+Web+/+Games+/+AI+/+Embedded" alt="typing banner">
 </a>
 
 <br>
@@ -31,25 +31,41 @@
 
 ## This is me :)
 
-Hi, I'm **Hamed Kazemi**, a mobile and full-stack engineer.
-I build apps people actually open every day, from the screen they tap
-to the API behind it, and I like owning the whole path in between.
+<img align="right" width="200" src="profile/brand.svg" alt="Laptop, phone and controller on a neon ring around a terminal prompt">
 
-- 📱 **Mobile first**: Flutter for cross-platform, Swift and Kotlin when the platform deserves native.
-- 🎯 **Building social platforms**: currently shipping **FrFr**, a social app with a native iOS client and a TypeScript / Node.js backend on MongoDB.
+Hi, I'm **Hamed Kazemi**, a full-stack developer and maker.
+**If it runs on code, I build it.** From the screen you tap to the API behind it,
+and sometimes the circuit board under it, I like owning the whole path.
+
+- 📱 **Phone apps**: Flutter for cross-platform, Swift and Kotlin when the platform deserves native.
+- 🎯 **Social platforms**: currently shipping **FrFr**, a social app with a native iOS client and a TypeScript / Node.js backend on MongoDB.
 - 🌐 **Web and backend**: React + Vite on the front, Node.js / TypeScript APIs behind it.
+- 🎮 **Games**: 2D and 3D games in Godot and Unreal Engine 5.
+- 🤖 **AI**: computer-vision and recommendation features inside real products.
+- ⚡ **Embedded**: STM32 controllers, sensors, relays and automation.
 - 🧩 **Design to code**: comfortable in Figma, obsessed with UI that feels right on a real device.
-- 🛠️ **Always exploring**: new tools, frameworks and whatever makes shipping faster.
-- 💬 Talk to me about **mobile architecture** or **building a social app from zero** and you'll have my full attention.
-<br>
+- 💬 Talk to me about **mobile architecture**, **building a social app from zero** or **anything that blinks** and you'll have my full attention.
+
+<br clear="right">
 
 <div align="center">
 
 ## my perfect stack
 
-<img src="https://skillicons.dev/icons?i=flutter,dart,swift,kotlin,react,vite,nodejs,ts,js,python,mongodb,mysql,figma,git,bitbucket,github&perline=8" alt="tech stack">
+<img src="https://skillicons.dev/icons?i=flutter,dart,swift,kotlin,react,vite,nodejs,ts,js,python,mongodb,mysql,godot,unreal,threejs,c,figma,git,bitbucket,github&perline=10" alt="tech stack">
 
 </div>
+
+---
+
+## selected work
+
+| Project | What it is | Stack |
+|---|---|---|
+| [**pixel-realm**](https://github.com/hamed75kazemii/pixel-realm) | 2D pixel-art fantasy adventure game | Godot |
+| [**Plant_watering_delshid**](https://github.com/hamed75kazemii/Plant_watering_delshid) | Scheduled plant-watering controller with RTC, relay pump and test button | STM32 · C |
+| [**khorramdarreh-estate-web**](https://github.com/hamed75kazemii/khorramdarreh-estate-web) | Rental-listings web app for Khorramdarreh | Web |
+| **FrFr** *(private)* | Gen Z social app: native iOS client + Node.js API | Swift · TypeScript · MongoDB |
 
 ---
 

@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" width="640" height="640" role="img" aria-label="Laptop, phone and controller linked on a neon ring around a terminal prompt">
+<defs><pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M 40 0 H 0 V 40" fill="none" stroke="#141923" stroke-width="1"/></pattern></defs>
+<rect width="640" height="640" rx="320" fill="#0A0C11"/><rect width="640" height="640" rx="320" fill="url(#grid)"/>
+
+<defs>
+<filter id="neon" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="9" result="b"></feGaussianBlur><feMerge><feMergeNode in="b"></feMergeNode><feMergeNode in="b"></feMergeNode><feMergeNode in="SourceGraphic"></feMergeNode></feMerge></filter>
+<filter id="soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3" result="b"></feGaussianBlur><feMerge><feMergeNode in="b"></feMergeNode><feMergeNode in="SourceGraphic"></feMergeNode></feMerge></filter>
+<filter id="line-glow" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="5" result="b"></feGaussianBlur><feMerge><feMergeNode in="b"></feMergeNode><feMergeNode in="b"></feMergeNode><feMergeNode in="SourceGraphic"></feMergeNode></feMerge></filter>
+<linearGradient id="g-pl" gradientUnits="userSpaceOnUse" x1="398.9" y1="471.8" x2="454.5" y2="156.3"><stop offset="0" stop-color="#FF7A3D"></stop><stop offset="1" stop-color="#4CE0FF"></stop></linearGradient>
+<linearGradient id="g-pc" gradientUnits="userSpaceOnUse" x1="398.9" y1="471.8" x2="153.4" y2="265.9"><stop offset="0" stop-color="#FF7A3D"></stop><stop offset="1" stop-color="#B18CFF"></stop></linearGradient>
+<linearGradient id="g-lc" gradientUnits="userSpaceOnUse" x1="454.5" y1="156.3" x2="153.4" y2="265.9"><stop offset="0" stop-color="#4CE0FF"></stop><stop offset="1" stop-color="#B18CFF"></stop></linearGradient>
+<linearGradient id="g-code" gradientUnits="userSpaceOnUse" x1="156" y1="206" x2="484" y2="434"><stop offset="0" stop-color="#4CE0FF"></stop><stop offset="0.5" stop-color="#B18CFF"></stop><stop offset="1" stop-color="#FF7A3D"></stop></linearGradient>
+</defs>
+<g fill="none" stroke-width="2.2" stroke-linecap="round" filter="url(#line-glow)" aria-hidden="true">
+<path d="M 398.9 471.8 A 185 185 0 0 0 454.5 156.3" stroke="url(#g-pl)"></path>
+<path d="M 398.9 471.8 A 185 185 0 0 1 153.4 265.9" stroke="url(#g-pc)"></path>
+<path d="M 454.5 156.3 A 185 185 0 0 0 153.4 265.9" stroke="url(#g-lc)"></path>
+</g>
+
+<g transform="translate(335.6,298) scale(0.38) translate(-320,-320)" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<g filter="url(#line-glow)">
+<polyline points="190,236 274,320 190,404" stroke="url(#g-code)" stroke-width="42"></polyline>
+<line x1="330" y1="404" x2="450" y2="404" stroke="url(#g-code)" stroke-width="42"></line>
+</g>
+<polyline points="190,236 274,320 190,404" stroke="#0A0C11" stroke-width="34"></polyline>
+<line x1="330" y1="404" x2="450" y2="404" stroke="#0A0C11" stroke-width="34"></line>
+</g><g fill="none" stroke="#FFFFFF" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<g transform="translate(454.5,156.3) scale(1) translate(-182,-148)">
+<rect fill="#0A0C11" stroke="#4CE0FF" stroke-width="1.3" x="112" y="95" width="140" height="92" rx="7"></rect>
+<rect x="116.5" y="99.5" width="131" height="83" rx="3.5"></rect>
+<path d="M 173 99.5 V 102 Q 173 104.5 175.5 104.5 H 188.5 Q 191 104.5 191 102 V 99.5"></path>
+<line x1="132" y1="120" x2="170" y2="120"></line>
+<line x1="144" y1="134" x2="204" y2="134"></line>
+<line x1="144" y1="148" x2="188" y2="148"></line>
+<line x1="132" y1="162" x2="160" y2="162"></line>
+<path fill="#0A0C11" stroke="#4CE0FF" stroke-width="1.3" d="M 94 188 H 270 V 190 Q 270 196 262 196.5 H 102 Q 94 196 94 190 Z"></path>
+<path d="M 168 188 Q 168 191 171 191 H 193 Q 196 191 196 188"></path>
+</g>
+<g transform="translate(153.4,265.9) scale(1.2) translate(-540,-325)">
+<rect fill="#0A0C11" stroke="#B18CFF" stroke-width="1.3" x="500" y="250" width="80" height="150" rx="16"></rect>
+<rect x="507" y="257" width="66" height="136" rx="11"></rect>
+<rect x="528" y="263" width="24" height="7" rx="3.5"></rect>
+<line x1="583" y1="292" x2="583" y2="314"></line>
+<line x1="497" y1="284" x2="497" y2="296"></line>
+<line x1="497" y1="304" x2="497" y2="324"></line>
+<rect x="515" y="284" width="13" height="13" rx="3.5"></rect>
+<rect x="534" y="284" width="13" height="13" rx="3.5"></rect>
+<rect x="553" y="284" width="13" height="13" rx="3.5"></rect>
+<rect x="515" y="303" width="13" height="13" rx="3.5"></rect>
+<rect x="534" y="303" width="13" height="13" rx="3.5"></rect>
+<line x1="528" y1="384" x2="552" y2="384"></line>
+</g>
+<g transform="translate(398.9,471.8) scale(0.85)">
+<path fill="#0A0C11" stroke="#FF7A3D" stroke-width="1.3" vector-effect="non-scaling-stroke" d="M -62 -50 C -30 -56, 30 -56, 62 -50 C 82 -46, 94 -32, 100 -8 C 106 16, 112 42, 108 58 C 104 72, 86 76, 76 64 C 66 52, 58 40, 44 36 C 20 30, -20 30, -44 36 C -58 40, -66 52, -76 64 C -86 76, -104 72, -108 58 C -112 42, -106 16, -100 -8 C -94 -32, -82 -46, -62 -50 Z"></path>
+<path stroke="#FF7A3D" stroke-width="1.3" vector-effect="non-scaling-stroke" d="M -86 -42 Q -72 -61 -40 -61"></path>
+<path stroke="#FF7A3D" stroke-width="1.3" vector-effect="non-scaling-stroke" d="M 86 -42 Q 72 -61 40 -61"></path>
+<circle vector-effect="non-scaling-stroke" cx="-56" cy="-14" r="16"></circle>
+<circle vector-effect="non-scaling-stroke" cx="-56" cy="-14" r="10"></circle>
+<path vector-effect="non-scaling-stroke" d="M -30.5 1 h9 v8.5 h8.5 v9 h-8.5 v8.5 h-9 v-8.5 h-8.5 v-9 h8.5 z"></path>
+<circle vector-effect="non-scaling-stroke" cx="26" cy="14" r="16"></circle>
+<circle vector-effect="non-scaling-stroke" cx="26" cy="14" r="10"></circle>
+<circle vector-effect="non-scaling-stroke" cx="56" cy="-28" r="7"></circle>
+<circle vector-effect="non-scaling-stroke" cx="70" cy="-14" r="7"></circle>
+<circle vector-effect="non-scaling-stroke" cx="56" cy="0" r="7"></circle>
+<circle vector-effect="non-scaling-stroke" cx="42" cy="-14" r="7"></circle>
+<circle vector-effect="non-scaling-stroke" cx="0" cy="-34" r="8"></circle>
+<circle vector-effect="non-scaling-stroke" cx="-17" cy="-14" r="4"></circle>
+<circle vector-effect="non-scaling-stroke" cx="17" cy="-14" r="4"></circle>
+<rect vector-effect="non-scaling-stroke" x="-5" y="-4" width="10" height="5" rx="2.5"></rect>
+</g>
+</g>
+
+</svg>
